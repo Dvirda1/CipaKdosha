@@ -260,6 +260,14 @@ section h2{font-size:clamp(34px,6.5vw,50px)}
 .about.solo p{font-size:19.5px;line-height:1.85;color:#2c3b26;max-width:600px;margin:0 auto}
 .about.solo p:first-of-type{font-size:21px;font-weight:500;margin-top:6px}
 .about.solo p+p::before{content:"";display:block;width:90px;height:9px;margin:16px auto 14px;background:radial-gradient(circle,var(--gold) 0 2.6px,transparent 3px) center/9px 9px no-repeat,linear-gradient(var(--gold),var(--gold)) left center/36px 1px no-repeat,linear-gradient(var(--gold),var(--gold)) right center/36px 1px no-repeat;opacity:.8}
+/* thin stitch ornament along both side margins of the light part of the site */
+section:not(.contact){position:relative}
+section:not(.contact)::before,section:not(.contact)::after{content:"";position:absolute;top:0;bottom:0;width:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='11'%3E%3Cg fill='none' stroke='%238a6a0c' stroke-width='.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 0V11M12.5 0V11'/%3E%3Cpath d='M4 0L10 5.5L4 11'/%3E%3C/g%3E%3Ccircle cx='5' cy='5.5' r='.8' fill='%238a6a0c'/%3E%3C/svg%3E") center top/14px 11px repeat-y;opacity:.55;pointer-events:none}
+section:not(.contact)::before{right:6px}
+section:not(.contact)::after{left:6px;transform:scaleX(-1)}
+.about.solo{position:static}
+section:has(.about)::before,section:has(.about)::after{bottom:-30px}
+@media (max-width:520px){section:not(.contact)::before{right:2px}section:not(.contact)::after{left:2px}section:not(.contact)::before,section:not(.contact)::after{width:10px;background-size:10px 8px;opacity:.45}}
 </style>
 </head>
 <body>
