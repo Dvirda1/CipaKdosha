@@ -268,6 +268,11 @@ section:not(.contact)::after{left:6px;transform:scaleX(-1)}
 .about.solo{position:static}
 section:has(.about)::before,section:has(.about)::after{bottom:-30px}
 @media (max-width:520px){section:not(.contact)::before{right:2px}section:not(.contact)::after{left:2px}section:not(.contact)::before,section:not(.contact)::after{width:10px;background-size:10px 8px;opacity:.45}}
+/* never let the page move sideways on phones (iPhone Safari / Galaxy) */
+html,body{max-width:100%;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+section,header,footer,.site-foot{max-width:100%;overflow-x:clip}
+img,svg{max-width:100%}
 </style>
 </head>
 <body>
