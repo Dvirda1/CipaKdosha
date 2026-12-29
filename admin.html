@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>ניהול · כיפה קדושה</title>
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="manifest" href="admin.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ניהול כיפה קדושה">
+<meta name="theme-color" content="#35492d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700&family=Heebo:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f3eed9;--card:#fffdf6;--ink:#24331e;--muted:#5d6650;--green:#35492d;--gold:#eed27c;--brown:#7a5d0a;--line:#ddd2b0;--soft:#e9e1c5;--bad:#a3322c;--badbg:#f6dfd8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Heebo,Arial,sans-serif;overflow-x:hidden}
+button,input,textarea,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:700;line-height:1.25;margin:0}
+:focus-visible{outline:3px solid #b8901c;outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:var(--green);color:var(--gold);padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:10px}
+.top b{flex:1;font:700 1.25rem/1.2 "Frank Ruhl Libre",serif}
+.top b small{display:block;font:400 .78rem Heebo;color:#dbe3cb}
+.top .btn.ghost{color:var(--gold);border-color:rgba(238,210,124,.5)}
+main{max-width:660px;margin:0 auto;padding:16px 16px calc(40px + env(safe-area-inset-bottom))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 18px;border:0;border-radius:12px;background:var(--green);color:var(--gold);font-weight:700;cursor:pointer;text-decoration:none}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink);font-weight:500}
+.btn.sm{min-height:40px;padding:6px 13px;font-size:.92rem}
+.btn.bad{background:var(--bad);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.wide{width:100%}
+.muted{color:var(--muted);font-size:.92rem;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.login{max-width:410px;margin:34px auto;text-align:center;padding:26px 22px}
+.login img{width:190px;max-width:70%;border-radius:14px;margin-bottom:14px}
+.login h1{font-size:1.6rem;margin-bottom:6px}
+.login form{margin-top:18px}
+.field{display:block;margin-bottom:14px;text-align:right}
+.field>span{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;color:var(--muted);margin-bottom:4px}
+.field input,.field textarea,.field select{width:100%;border:1px solid #c9bc93;background:#fff;border-radius:12px;padding:11px 12px;min-height:46px}
+.field textarea{resize:vertical;line-height:1.55;display:block}
+.lnk{border:0;background:none;padding:0;color:var(--brown);text-decoration:underline;cursor:pointer;font-size:.88rem;white-space:nowrap}
+.head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 14px}
+.head h2{font-size:1.5rem}
+.hello{margin:8px 0 18px}.hello h1{font-size:1.8rem}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:132px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:right;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .2s}
+.tile:hover{border-color:#b8901c}
+.tile svg{width:27px;height:27px;color:var(--brown);margin-bottom:9px}
+.tile b{font-size:1.06rem}.tile small{color:var(--muted);font-size:.88rem;line-height:1.4}
+details.grp{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+details.grp summary{list-style:none;cursor:pointer;padding:15px 18px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+details.grp summary::-webkit-details-marker{display:none}
+details.grp summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--brown)}
+details.grp[open] summary::after{content:"−"}
+details.grp .in{padding:2px 18px 6px}
+.save{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));margin-top:16px;box-shadow:0 6px 20px rgba(36,51,30,.3)}
+.save:disabled{position:static;box-shadow:none}
+.qh{display:flex;align-items:center;gap:6px;margin-bottom:10px}.qh b{flex:1}
+.pics h3{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:1.2rem;margin-bottom:12px}
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:560px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+.pgrid button{position:relative;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:var(--soft);cursor:pointer}
+.pgrid img{width:100%;height:100%;object-fit:cover;display:block}
+.pgrid i{position:absolute;top:6px;right:6px;background:var(--green);color:var(--gold);font:700 .74rem Heebo;border-radius:20px;padding:2px 9px}
+.big{display:block;width:100%;max-height:44vh;object-fit:contain;border-radius:12px;background:var(--soft);margin:10px 0 14px}
+.up{position:relative}.up input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;font-size:0}
+.up:focus-within{outline:3px solid #b8901c;outline-offset:2px}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(28,40,22,.6);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet .in{background:var(--card);width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+@media(min-width:700px){.sheet{align-items:center}.sheet .in{border-radius:20px}}
+.sheet h3{font-size:1.3rem;margin-bottom:6px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.acts .w{grid-column:1/-1}
+.crop{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:#e6dcc0;margin:12px 0;touch-action:none;cursor:grab}
+.crop img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
+input[type=range]{width:100%;accent-color:var(--green);min-height:40px}
+.toast{position:fixed;z-index:30;left:50%;top:calc(74px + env(safe-area-inset-top));transform:translate(-50%,-20px);box-shadow:0 6px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;background:var(--ink);color:#fff;border-radius:12px;padding:11px 18px;max-width:90vw;text-align:center;transition:.25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.busy{opacity:.5;pointer-events:none}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top" hidden><b>כיפה קדושה<small>דף הניהול</small></b><button class="btn ghost sm" id="pwbtn" type="button">סיסמה</button><button class="btn ghost sm" id="logout" type="button">יציאה</button></header>
+<main id="app"></main>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="in" id="sheetIn"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="admin.js?v=1"></script>
+</body>
+</html>

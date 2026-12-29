@@ -1,0 +1,11 @@
+{
+  "name": "kipa-kdosha",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "7.0.13"
+  }
+}

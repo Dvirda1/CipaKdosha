@@ -1,0 +1,1 @@
+{ "name": "ניהול כיפה קדושה", "short_name": "ניהול כיפות", "start_url": "/admin", "scope": "/admin", "display": "standalone", "dir": "rtl", "lang": "he", "background_color": "#f3eed9", "theme_color": "#35492d", "icons": [{ "src": "/favicon.png", "sizes": "any", "type": "image/png" }] }
